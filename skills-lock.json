@@ -5,6 +5,11 @@
       "source": "leifermendez/skill-builderbot-code",
       "sourceType": "github",
       "computedHash": "f11ee42c6183beffd7c29ff08c49112270161bf8d2940e9163a6a7edfbcf73aa"
+    },
+    "gws-sheets": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "21c951f8bf399bb941740ab8b048157b43088ad96b743976e88abb0046d263d2"
     }
   }
 }

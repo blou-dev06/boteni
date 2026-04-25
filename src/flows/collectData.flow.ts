@@ -1,4 +1,5 @@
 import { addKeyword, utils } from '@builderbot/bot'
+import { appendLead } from '../services/googleSheets.service'
 
 const serviceNames: Record<string, string> = {
     '1': 'Automatización + Chatbot',
@@ -145,9 +146,20 @@ export const flowNameEmail = addKeyword(utils.setEvent('NAME_EMAIL'))
             '',
             '¡Gracias por tu interés! 🎉',
             'Nuestro equipo de Enigle se pondrá en contacto contigo pronto.',
+            '',
+            '🌐 https://enigle.online',
         ].join('\n')
 
         await flowDynamic([{ body: summary, delay: 500 }])
+
+        await appendLead({
+            name: state.get('name') || ctx.name || 'Usuario',
+            email: state.get('email') || '',
+            service: state.get('selectedService') || '',
+            approach: state.get('selectedApproach') || '',
+            projectIdea: state.get('projectIdea') || '',
+            assets: state.get('assets') || '',
+        })
     })
     .addAction(async (_, { endFlow }) => {
         return endFlow('¡Hasta pronto! 👋')

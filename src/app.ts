@@ -1,3 +1,4 @@
+import 'dotenv/config'
 import { join } from 'path'
 import { createBot, createProvider } from '@builderbot/bot'
 import { MemoryDB as Database } from '@builderbot/bot'

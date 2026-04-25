@@ -4,9 +4,7 @@
     "ignore": [
       "**/*.test.ts",
       "**/*.spec.ts"
-  ],
-    "delay": "3",
-    "execMap": {
-      "ts": "tsx"
-    }
+    ],
+    "delay": "1000",
+    "exec": "tsx"
   }
