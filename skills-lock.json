@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "builderbot-code-skill": {
+      "source": "leifermendez/skill-builderbot-code",
+      "sourceType": "github",
+      "computedHash": "f11ee42c6183beffd7c29ff08c49112270161bf8d2940e9163a6a7edfbcf73aa"
+    }
+  }
+}
