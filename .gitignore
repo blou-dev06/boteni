@@ -5,6 +5,11 @@ node_modules
 *_sessions
 *tokens
 .wwebjs*
+.rollup.cache
 
 *.log
 *qr.png
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json

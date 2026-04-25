@@ -1,4 +1,5 @@
-import typescript from 'rollup-plugin-typescript2'
+import typescript from '@rollup/plugin-typescript'
+import resolve from '@rollup/plugin-node-resolve'
 
 export default {
     input: 'src/app.ts',
@@ -6,8 +7,9 @@ export default {
         file: 'dist/app.js',
         format: 'esm',
     },
+    external: (id) => !id.startsWith('.') && !id.startsWith('/') && !id.startsWith('\0'),
     onwarn: (warning) => {
         if (warning.code === 'UNRESOLVED_IMPORT') return
     },
-    plugins: [typescript()],
+    plugins: [resolve({ extensions: ['.ts', '.js'] }), typescript()],
 }
